@@ -1,0 +1,15 @@
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\bin\Debug\net9.0\StudyAssistant.exe
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\bin\Debug\net9.0\StudyAssistant.deps.json
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\bin\Debug\net9.0\StudyAssistant.runtimeconfig.json
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\bin\Debug\net9.0\StudyAssistant.dll
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\bin\Debug\net9.0\StudyAssistant.pdb
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\obj\Debug\net9.0\StudyAssistant.GeneratedMSBuildEditorConfig.editorconfig
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\obj\Debug\net9.0\StudyAssistant.AssemblyInfoInputs.cache
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\obj\Debug\net9.0\StudyAssistant.AssemblyInfo.cs
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\obj\Debug\net9.0\StudyAssistant.csproj.CoreCompileInputs.cache
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\obj\Debug\net9.0\StudyAssistant.dll
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\obj\Debug\net9.0\refint\StudyAssistant.dll
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\obj\Debug\net9.0\StudyAssistant.pdb
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\obj\Debug\net9.0\StudyAssistant.genruntimeconfig.cache
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\obj\Debug\net9.0\ref\StudyAssistant.dll
+F:\__==----C# projects----==__\____OOP____\StudyAssistant\StudyAssistant\bin\Debug\net9.0\data.json

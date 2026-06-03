@@ -1,0 +1,40 @@
+﻿{
+  "dailyAvailableStudyHours": 3.5,
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Matek házi feladat és gyakorlás",
+      "subject": "Matematika",
+      "estimatedHours": 2.0,
+      "deadline": "2026-06-05T14:00:00"
+    },
+    {
+      "id": 2,
+      "title": "Töri esszé a Második Világháborúról",
+      "subject": "Történelem",
+      "estimatedHours": 5.5,
+      "deadline": "2026-06-08T08:00:00"
+    },
+    {
+      "id": 3,
+      "title": "Angol szódolgozat készülés",
+      "subject": "Angol",
+      "estimatedHours": 1.0,
+      "deadline": "2026-06-04T12:00:00"
+    },
+    {
+      "id": 4,
+      "title": "Infó programozási projekt",
+      "subject": "Asztali Alkalmazások",
+      "estimatedHours": 4.0,
+      "deadline": "2026-06-06T23:59:00"
+    },
+    {
+      "id": 5,
+      "title": "Fizika szorgalmi másolás",
+      "subject": "Fizika",
+      "estimatedHours": 1.5,
+      "deadline": "2026-06-09T16:00:00"
+    }
+  ]
+}
