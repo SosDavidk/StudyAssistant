@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StudyAssistant")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c884e38dc7b25447a7ea0ed41520530119761b29")]
 [assembly: System.Reflection.AssemblyProductAttribute("StudyAssistant")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StudyAssistant")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
